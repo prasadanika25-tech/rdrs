@@ -1,0 +1,19 @@
+watch_folders: [data/sandbox]
+database: data/rdrs.db
+quarantine_dir: data/quarantine
+log_dir: logs
+report_dir: data/reports
+simulation_mode: true
+terminate_process: false   # only ever logged, never performed
+window_seconds: 60
+thresholds:
+  modified_files: 20
+  renames: 10
+  extension_changes: 10
+  high_entropy_files: 5
+  entropy: 7.2
+  cpu_percent: 80
+weights: {rapid_encryption: 40, mass_rename: 30, high_entropy: 25, cpu_spike: 15, unknown_program: 10}
+levels: {warning: 40, critical: 70}
+trusted_programs: [explorer.exe, code, code.exe, git, git.exe]
+compressed_extensions: [.zip, .gz, .7z, .rar, .jpg, .jpeg, .png, .mp4, .mp3, .pdf, .docx, .xlsx, .pptx]

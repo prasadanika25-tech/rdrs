@@ -1,0 +1,473 @@
+{
+  "incident_id": 1,
+  "opened": "2026-12-22T21:13:12.689131+00:00",
+  "threat_score": 95,
+  "signals": [
+    "high_entropy",
+    "mass_rename",
+    "rapid_encryption"
+  ],
+  "suspect_process_best_guess": null,
+  "affected_files": [
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_0.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_1.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_2.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_3.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_4.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_5.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_6.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_7.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_8.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_9.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_10.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_11.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_12.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_13.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_14.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_15.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_16.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_17.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_18.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_19.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_20.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_21.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_22.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_23.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_24.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_25.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_26.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_27.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_28.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_29.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_30.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_31.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_32.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_33.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_34.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_35.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_36.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_37.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_38.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_39.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_40.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_41.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_42.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_43.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_44.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_45.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_46.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_47.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_48.locked",
+    "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_49.locked"
+  ],
+  "evidence": [
+    "data\\quarantine\\incident_1\\bc89c73a_file_0.locked.evidence",
+    "data\\quarantine\\incident_1\\5474675a_file_1.locked.evidence",
+    "data\\quarantine\\incident_1\\c4739b90_file_2.locked.evidence",
+    "data\\quarantine\\incident_1\\3e34491f_file_3.locked.evidence",
+    "data\\quarantine\\incident_1\\5641d7b0_file_4.locked.evidence",
+    "data\\quarantine\\incident_1\\e839c83d_file_5.locked.evidence",
+    "data\\quarantine\\incident_1\\5d5bcfbb_file_6.locked.evidence",
+    "data\\quarantine\\incident_1\\0d07263f_file_7.locked.evidence",
+    "data\\quarantine\\incident_1\\2d5416de_file_8.locked.evidence",
+    "data\\quarantine\\incident_1\\3f8f3844_file_9.locked.evidence",
+    "data\\quarantine\\incident_1\\ce6aab3d_file_10.locked.evidence",
+    "data\\quarantine\\incident_1\\8bfe2bbb_file_11.locked.evidence",
+    "data\\quarantine\\incident_1\\d7da0286_file_12.locked.evidence",
+    "data\\quarantine\\incident_1\\48ec4a6f_file_13.locked.evidence",
+    "data\\quarantine\\incident_1\\f6617450_file_14.locked.evidence",
+    "data\\quarantine\\incident_1\\ab595c23_file_15.locked.evidence",
+    "data\\quarantine\\incident_1\\6301089e_file_16.locked.evidence",
+    "data\\quarantine\\incident_1\\c0d2a319_file_17.locked.evidence",
+    "data\\quarantine\\incident_1\\965fd31a_file_18.locked.evidence",
+    "data\\quarantine\\incident_1\\caed5e53_file_19.locked.evidence",
+    "data\\quarantine\\incident_1\\5c200c89_file_20.locked.evidence",
+    "data\\quarantine\\incident_1\\29e3fd24_file_21.locked.evidence",
+    "data\\quarantine\\incident_1\\4d112862_file_22.locked.evidence",
+    "data\\quarantine\\incident_1\\65561b42_file_23.locked.evidence",
+    "data\\quarantine\\incident_1\\01a41b34_file_24.locked.evidence",
+    "data\\quarantine\\incident_1\\d7bce8d2_file_25.locked.evidence",
+    "data\\quarantine\\incident_1\\17251473_file_26.locked.evidence",
+    "data\\quarantine\\incident_1\\5cbfd1e1_file_27.locked.evidence",
+    "data\\quarantine\\incident_1\\59b993d2_file_28.locked.evidence",
+    "data\\quarantine\\incident_1\\722f9dc7_file_29.locked.evidence",
+    "data\\quarantine\\incident_1\\da134b7f_file_30.locked.evidence",
+    "data\\quarantine\\incident_1\\684aa931_file_31.locked.evidence",
+    "data\\quarantine\\incident_1\\f182551f_file_32.locked.evidence",
+    "data\\quarantine\\incident_1\\6a0cfbb8_file_33.locked.evidence",
+    "data\\quarantine\\incident_1\\5d361f09_file_34.locked.evidence",
+    "data\\quarantine\\incident_1\\ff73853b_file_35.locked.evidence",
+    "data\\quarantine\\incident_1\\a7c29e34_file_36.locked.evidence",
+    "data\\quarantine\\incident_1\\2e2b9b99_file_37.locked.evidence",
+    "data\\quarantine\\incident_1\\fc063786_file_38.locked.evidence",
+    "data\\quarantine\\incident_1\\5299c876_file_39.locked.evidence",
+    "data\\quarantine\\incident_1\\685d2575_file_40.locked.evidence",
+    "data\\quarantine\\incident_1\\13f5ad31_file_41.locked.evidence",
+    "data\\quarantine\\incident_1\\7fe09525_file_42.locked.evidence",
+    "data\\quarantine\\incident_1\\7228b511_file_43.locked.evidence",
+    "data\\quarantine\\incident_1\\cfe61898_file_44.locked.evidence",
+    "data\\quarantine\\incident_1\\c66d779f_file_45.locked.evidence",
+    "data\\quarantine\\incident_1\\8bb44db8_file_46.locked.evidence",
+    "data\\quarantine\\incident_1\\af65b3a4_file_47.locked.evidence",
+    "data\\quarantine\\incident_1\\7d58672e_file_48.locked.evidence",
+    "data\\quarantine\\incident_1\\7e5483cc_file_49.locked.evidence"
+  ],
+  "recommendations": [
+    "Disconnect the affected machine from the network.",
+    "Identify and verify the suspect process before stopping it.",
+    "Preserve the quarantine folder and logs.",
+    "Restore files from a known-good offline backup."
+  ],
+  "timeline": [
+    {
+      "time": "2026-12-22T21:13:12.456412+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_0.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_0.locked",
+      "entropy": 7.9913753942120405
+    },
+    {
+      "time": "2026-12-22T21:13:12.482881+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_1.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_1.locked",
+      "entropy": 7.991095306387331
+    },
+    {
+      "time": "2026-12-22T21:13:12.505757+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_2.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_2.locked",
+      "entropy": 7.992435155936166
+    },
+    {
+      "time": "2026-12-22T21:13:12.524619+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_3.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_3.locked",
+      "entropy": 7.989209405139511
+    },
+    {
+      "time": "2026-12-22T21:13:12.544989+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_4.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_4.locked",
+      "entropy": 7.990952397844996
+    },
+    {
+      "time": "2026-12-22T21:13:12.578837+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_5.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_5.locked",
+      "entropy": 7.990181598416289
+    },
+    {
+      "time": "2026-12-22T21:13:12.601114+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_6.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_6.locked",
+      "entropy": 7.990359112857561
+    },
+    {
+      "time": "2026-12-22T21:13:12.629653+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_7.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_7.locked",
+      "entropy": 7.9918981754688145
+    },
+    {
+      "time": "2026-12-22T21:13:12.650100+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_8.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_8.locked",
+      "entropy": 7.989189435301928
+    },
+    {
+      "time": "2026-12-22T21:13:12.689131+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_9.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_9.locked",
+      "entropy": 7.990993326279754
+    },
+    {
+      "time": "2026-12-22T21:13:12.721818+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_10.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_10.locked",
+      "entropy": 7.99128396325602
+    },
+    {
+      "time": "2026-12-22T21:13:12.737111+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_11.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_11.locked",
+      "entropy": 7.991253180442492
+    },
+    {
+      "time": "2026-12-22T21:13:12.771327+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_12.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_12.locked",
+      "entropy": 7.9894572114627564
+    },
+    {
+      "time": "2026-12-22T21:13:12.821628+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_13.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_13.locked",
+      "entropy": 7.9907030940788895
+    },
+    {
+      "time": "2026-12-22T21:13:12.853492+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_14.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_14.locked",
+      "entropy": 7.990683052528392
+    },
+    {
+      "time": "2026-12-22T21:13:12.873540+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_15.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_15.locked",
+      "entropy": 7.991298891798753
+    },
+    {
+      "time": "2026-12-22T21:13:12.898014+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_16.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_16.locked",
+      "entropy": 7.989961332932811
+    },
+    {
+      "time": "2026-12-22T21:13:12.943011+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_17.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_17.locked",
+      "entropy": 7.989747833798878
+    },
+    {
+      "time": "2026-12-22T21:13:12.966523+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_18.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_18.locked",
+      "entropy": 7.991580037486272
+    },
+    {
+      "time": "2026-12-22T21:13:13.004330+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_19.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_19.locked",
+      "entropy": 7.990743788569703
+    },
+    {
+      "time": "2026-12-22T21:13:13.025500+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_20.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_20.locked",
+      "entropy": 7.991983020355379
+    },
+    {
+      "time": "2026-12-22T21:13:13.053626+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_21.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_21.locked",
+      "entropy": 7.991005243142981
+    },
+    {
+      "time": "2026-12-22T21:13:13.083356+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_22.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_22.locked",
+      "entropy": 7.989711793121273
+    },
+    {
+      "time": "2026-12-22T21:13:13.107609+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_23.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_23.locked",
+      "entropy": 7.990594808342334
+    },
+    {
+      "time": "2026-12-22T21:13:13.135870+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_24.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_24.locked",
+      "entropy": 7.991313617098312
+    },
+    {
+      "time": "2026-12-22T21:13:13.165807+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_25.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_25.locked",
+      "entropy": 7.989669837280215
+    },
+    {
+      "time": "2026-12-22T21:13:13.194346+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_26.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_26.locked",
+      "entropy": 7.989421383126549
+    },
+    {
+      "time": "2026-12-22T21:13:13.231230+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_27.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_27.locked",
+      "entropy": 7.991425941628894
+    },
+    {
+      "time": "2026-12-22T21:13:13.265871+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_28.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_28.locked",
+      "entropy": 7.989955062135564
+    },
+    {
+      "time": "2026-12-22T21:13:13.297073+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_29.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_29.locked",
+      "entropy": 7.990564431077777
+    },
+    {
+      "time": "2026-12-22T21:13:13.344422+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_30.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_30.locked",
+      "entropy": 7.991524523080361
+    },
+    {
+      "time": "2026-12-22T21:13:13.382303+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_31.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_31.locked",
+      "entropy": 7.991477864850861
+    },
+    {
+      "time": "2026-12-22T21:13:13.415225+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_32.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_32.locked",
+      "entropy": 7.990269958957471
+    },
+    {
+      "time": "2026-12-22T21:13:13.447510+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_33.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_33.locked",
+      "entropy": 7.990194345214138
+    },
+    {
+      "time": "2026-12-22T21:13:13.518260+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_34.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_34.locked",
+      "entropy": 7.990734459913922
+    },
+    {
+      "time": "2026-12-22T21:13:13.546045+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_35.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_35.locked",
+      "entropy": 7.990161951987143
+    },
+    {
+      "time": "2026-12-22T21:13:13.593928+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_36.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_36.locked",
+      "entropy": 7.991586096993816
+    },
+    {
+      "time": "2026-12-22T21:13:13.626405+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_37.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_37.locked",
+      "entropy": 7.990186905892001
+    },
+    {
+      "time": "2026-12-22T21:13:13.662047+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_38.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_38.locked",
+      "entropy": 7.991652518656889
+    },
+    {
+      "time": "2026-12-22T21:13:13.693328+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_39.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_39.locked",
+      "entropy": 7.990894155617889
+    },
+    {
+      "time": "2026-12-22T21:13:13.739930+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_40.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_40.locked",
+      "entropy": 7.99160391219614
+    },
+    {
+      "time": "2026-12-22T21:13:13.779431+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_41.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_41.locked",
+      "entropy": 7.990543036658463
+    },
+    {
+      "time": "2026-12-22T21:13:13.811456+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_42.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_42.locked",
+      "entropy": 7.990784329115877
+    },
+    {
+      "time": "2026-12-22T21:13:13.869315+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_43.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_43.locked",
+      "entropy": 7.9896208332630785
+    },
+    {
+      "time": "2026-12-22T21:13:13.902925+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_44.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_44.locked",
+      "entropy": 7.990943726491948
+    },
+    {
+      "time": "2026-12-22T21:13:13.934207+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_45.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_45.locked",
+      "entropy": 7.989379820835487
+    },
+    {
+      "time": "2026-12-22T21:13:13.973000+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_46.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_46.locked",
+      "entropy": 7.990912639150265
+    },
+    {
+      "time": "2026-12-22T21:13:14.002583+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_47.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_47.locked",
+      "entropy": 7.990306780158473
+    },
+    {
+      "time": "2026-12-22T21:13:14.037740+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_48.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_48.locked",
+      "entropy": 7.990696334346404
+    },
+    {
+      "time": "2026-12-22T21:13:14.064363+00:00",
+      "event": "moved",
+      "path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_49.txt",
+      "new_path": "C:\\Users\\l\\Downloads\\rdrs\\rdrs\\data\\sandbox\\run_thnde1zf\\file_49.locked",
+      "entropy": 7.99051548642201
+    }
+  ]
+}

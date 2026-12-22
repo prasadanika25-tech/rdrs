@@ -1,0 +1,4 @@
+2026-12-23 02:43:15.158 +05:30 | WARNING  | app.pipeline:handle:45 - Warning: score 40 (rapid_encryption)
+2026-12-23 02:43:15.427 +05:30 | WARNING  | app.pipeline:handle:45 - Critical: score 95 (rapid_encryption, mass_rename, high_entropy)
+2026-12-23 02:45:41.493 +05:30 | WARNING  | app.pipeline:handle:45 - Warning: score 40 (rapid_encryption)
+2026-12-23 02:45:41.950 +05:30 | WARNING  | app.pipeline:handle:45 - Critical: score 95 (rapid_encryption, mass_rename, high_entropy)
