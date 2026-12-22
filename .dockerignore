@@ -1,0 +1,9 @@
+.venv
+__pycache__
+.coverage
+data/*.db
+data/quarantine
+data/reports
+data/settings_override.json
+data/sandbox/run_*
+logs/*.log
